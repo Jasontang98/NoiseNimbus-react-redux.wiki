@@ -9,3 +9,14 @@ email| string| not null, unique
 hashedPassword| binary| not null
 createdAt| datetime| not null
 updatedAt| datetime| not null
+
+## `songs`
+column name| data type| details
+----------- | ----------- | ----------- 
+id| integer| not null, primary key
+userId| integer| not null, foreign key
+url| string| not null
+title| string| not null
+createdAt| datetime| not null
+updatedAt| datetime| not null
+* `userId` references `users` table
