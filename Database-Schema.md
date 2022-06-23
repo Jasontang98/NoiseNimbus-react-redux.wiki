@@ -20,3 +20,34 @@ title| string| not null
 createdAt| datetime| not null
 updatedAt| datetime| not null
 * `userId` references `users` table
+
+## `playlists`
+column name| data type| details
+----------- | ----------- | ----------- 
+id| integer| not null, primary key
+userId| integer| not null, foreign key
+title| string| not null
+createdAt| datetime| not null
+updatedAt| datetime| not null
+* `userId` references `users` table
+
+## `comments`
+column name| data type| details
+----------- | ----------- | ----------- 
+id| integer| not null, primary key
+userId| integer| not null, foreign key
+songId| integer| not null, foreign key
+body| text| not null
+createdAt| datetime| not null
+updatedAt| datetime| not null
+* `userId` references `users` table
+* `songId` references `songs` table
+
+## `SongPlaylists`
+column name| data type| details
+----------- | ----------- | ----------- 
+id| integer| not null, primary key
+playlistId| integer| not null, foreign key
+songId| integer| not null, foreign key
+* `playlistId` references `users` table
+* `songId` references `songs` table
