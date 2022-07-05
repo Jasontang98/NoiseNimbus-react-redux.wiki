@@ -1,4 +1,4 @@
-store = {
+```store = {
     session: {},
     songDetail: {
         songId: {
@@ -25,3 +25,4 @@ store = {
         optionalOrderedList: []
     }
 }
+```
