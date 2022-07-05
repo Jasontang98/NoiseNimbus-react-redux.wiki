@@ -8,8 +8,7 @@
                     commentId: {
                             commentData,
                             user: {userData of author}
-                    },
-                }
+            }
         }
     }
 }
