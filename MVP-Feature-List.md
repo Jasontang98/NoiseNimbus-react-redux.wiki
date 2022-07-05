@@ -18,9 +18,3 @@ MVP Lists
 * Logged in users can post comments on songs.
 * Logged in users can edit and delete their own comments.
 * Logged in users can view comments on song.
-
-## 4. Playlists
-* Logged in users can create a playlist.
-* Logged in users can add songs to there own playlists.
-* Logged in users can listen to there own playlists.
-
