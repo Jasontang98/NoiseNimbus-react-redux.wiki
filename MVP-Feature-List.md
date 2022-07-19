@@ -7,7 +7,7 @@ MVP Lists
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in.
 * Logged in users are directed to a list of all the songs.
-* Logged out users are directed to a the home page.
+* Logged out users are directed to the home page.
 
 ## 2. Songs
 * Logged in users can add songs.
